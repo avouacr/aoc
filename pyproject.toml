@@ -1,0 +1,12 @@
+[project]
+name = "aoc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "avouacr", email = "avouacr@pm.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ruff>=0.17.6",
+]
